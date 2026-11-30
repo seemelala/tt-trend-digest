@@ -1,0 +1,122 @@
+{
+ "version": 1,
+ "date": "2026-11-30",
+ "language": "en",
+ "title": "EveryInfra Trend Digest · Mon, Nov 30",
+ "keywords": [
+  "kan.ban",
+  "Procexp",
+  "BoopFace"
+ ],
+ "sections": [
+  {
+   "id": "ruanyf_weekly",
+   "label": "周刊项目精选",
+   "icon_url": "",
+   "items": [
+    {
+     "id": "ruanyf_weekly:kanbn/kan",
+     "source": "ruanyf_weekly",
+     "title": "kan.ban",
+     "url": "https://github.com/kanbn/kan",
+     "summary": "基于 JS 的开源看板应用，Trello 替代品。",
+     "metric_text": "周刊第 419 期",
+     "metrics": [],
+     "why": "",
+     "extra": {
+      "platform": "ruanyf_weekly",
+      "issue": 419
+     }
+    },
+    {
+     "id": "ruanyf_weekly:microsoft/procexp-mac",
+     "source": "ruanyf_weekly",
+     "title": "Procexp-Mac",
+     "url": "https://github.com/microsoft/procexp-mac",
+     "summary": "一个 macOS 桌面应用，可以查看每个进程的详细信息，相当于把 Process Explorer 移植到 Mac。",
+     "metric_text": "周刊第 419 期",
+     "metrics": [],
+     "why": "",
+     "extra": {
+      "platform": "ruanyf_weekly",
+      "issue": 419
+     }
+    },
+    {
+     "id": "ruanyf_weekly:cx-artlab/boopface",
+     "source": "ruanyf_weekly",
+     "title": "BoopFace",
+     "url": "https://github.com/cx-artlab/boopface",
+     "summary": "一个 Web 组件，可以在网页插入 SVG 机器人脸组件，适用于 AI 聊天机器人和 Agent 界面，提供18种表情和互动。（@CX-ArtLab 投稿）",
+     "metric_text": "周刊第 419 期",
+     "metrics": [],
+     "why": "",
+     "extra": {
+      "platform": "ruanyf_weekly",
+      "issue": 419
+     }
+    },
+    {
+     "id": "ruanyf_weekly:aaronsuns/melarka",
+     "source": "ruanyf_weekly",
+     "title": "Melarka",
+     "url": "https://github.com/aaronsuns/melarka",
+     "summary": "一个本地的音乐流媒体服务器，可以播放本地和 YouTube 音乐，支持多账号，提供安卓和 iOS 客户端。（@aaronsuns 投稿）",
+     "metric_text": "周刊第 419 期",
+     "metrics": [],
+     "why": "",
+     "extra": {
+      "platform": "ruanyf_weekly",
+      "issue": 419
+     }
+    },
+    {
+     "id": "ruanyf_weekly:vicanso/cyberapi",
+     "source": "ruanyf_weekly",
+     "title": "Cyber API",
+     "url": "https://github.com/vicanso/cyberapi",
+     "summary": "用于 API 调试的桌面客户端，使用 Rust + GPUI 构建，由于通过 GPU 直接绘制，没有了 Electron 的内存占用与卡顿。（@vicanso 投稿）",
+     "metric_text": "周刊第 419 期",
+     "metrics": [],
+     "why": "",
+     "extra": {
+      "platform": "ruanyf_weekly",
+      "issue": 419
+     }
+    }
+   ]
+  }
+ ],
+ "weekly": null,
+ "usage": {
+  "calls": 3,
+  "charged_usd": 0.0,
+  "failed": [
+   {
+    "source": "github/trending",
+    "reason": "http_402",
+    "detail": "{\"error\":{\"code\":\"quota_exhausted\",\"message\":\"insufficient quota, please top up\",\"request_id\":\"req_cb5e9ad51f9a4b08\",\"fault\":\"account\",\"retryable\":false,\"next_steps\":[\"The balance can't pay for this call. Nothing was charged. The account has never topped up; tell the user a first top-up opens at https://everyinfra.com/app#redeem?amount=10 (see `topup`).\"],\"topup\":{\"first_topup\":true,\"amount_usd\":10,\"url\":\"https://everyinfra.com/app#redeem?amount=10\",\"message\":\"This account has never topped up. A"
+   },
+   {
+    "source": "producthunt/trending",
+    "reason": "http_402",
+    "detail": "{\"error\":{\"code\":\"quota_exhausted\",\"message\":\"insufficient quota, please top up\",\"request_id\":\"req_4aa3b62db5a8427a\",\"fault\":\"account\",\"retryable\":false,\"next_steps\":[\"The balance can't pay for this call. Nothing was charged. The account has never topped up; tell the user a first top-up opens at https://everyinfra.com/app#redeem?amount=10 (see `topup`).\"],\"topup\":{\"first_topup\":true,\"amount_usd\":10,\"url\":\"https://everyinfra.com/app#redeem?amount=10\",\"message\":\"This account has never topped up. A"
+   },
+   {
+    "source": "google_news/search",
+    "reason": "http_402",
+    "detail": "{\"error\":{\"code\":\"quota_exhausted\",\"message\":\"insufficient quota, please top up\",\"request_id\":\"req_d8fab06d666f4144\",\"fault\":\"account\",\"retryable\":false,\"next_steps\":[\"The balance can't pay for this call. Nothing was charged. The account has never topped up; tell the user a first top-up opens at https://everyinfra.com/app#redeem?amount=10 (see `topup`).\"],\"topup\":{\"first_topup\":true,\"amount_usd\":10,\"url\":\"https://everyinfra.com/app#redeem?amount=10\",\"message\":\"This account has never topped up. A"
+   }
+  ]
+ },
+ "index_entry": {
+  "date": "2026-11-30",
+  "title": "EveryInfra Trend Digest · Mon, Nov 30",
+  "keywords": [
+   "kan.ban",
+   "Procexp",
+   "BoopFace"
+  ],
+  "count": 5
+ }
+}
