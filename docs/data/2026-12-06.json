@@ -1,0 +1,122 @@
+{
+ "version": 1,
+ "date": "2026-12-06",
+ "language": "en",
+ "title": "EveryInfra Trend Digest · Sun, Dec 6",
+ "keywords": [
+  "从零训练你的 GPT",
+  "2D 游戏开发入门",
+  "Linkit"
+ ],
+ "sections": [
+  {
+   "id": "ruanyf_weekly",
+   "label": "周刊项目精选",
+   "icon_url": "",
+   "items": [
+    {
+     "id": "ruanyf_weekly:l0k1ngg/how-to-train-your-gpt-zh",
+     "source": "ruanyf_weekly",
+     "title": "从零训练你的 GPT",
+     "url": "https://github.com/l0k1ngg/how-to-train-your-gpt-zh",
+     "summary": "英文仓库“How to Train Your GPT”的中文版，教你从零开始搭建、训练并运行一个现代语言模型。（@l0K1ngg 投稿）",
+     "metric_text": "周刊第 422 期",
+     "metrics": [],
+     "why": "",
+     "extra": {
+      "platform": "ruanyf_weekly",
+      "issue": 422
+     }
+    },
+    {
+     "id": "ruanyf_weekly:2dgd-f0th/2dgd_f0th",
+     "source": "ruanyf_weekly",
+     "title": "2D 游戏开发入门",
+     "url": "https://github.com/2dgd-f0th/2dgd_f0th",
+     "summary": "一本开源的英文电子书，介绍如何开发一个 2D 游戏，有各种编程语言的版本（伪代码、Python、C++、JavaScript、Lua）。",
+     "metric_text": "周刊第 422 期",
+     "metrics": [],
+     "why": "",
+     "extra": {
+      "platform": "ruanyf_weekly",
+      "issue": 422
+     }
+    },
+    {
+     "id": "ruanyf_weekly:blue-idea/linkit",
+     "source": "ruanyf_weekly",
+     "title": "Linkit",
+     "url": "https://github.com/blue-idea/linkit",
+     "summary": "浏览器书签的桌面管理器，基于 Go + Wails + SQLite 构建，支持本地语义向量检索、404 死链检测与知识图谱。（@blue-idea 投稿）",
+     "metric_text": "周刊第 418 期",
+     "metrics": [],
+     "why": "",
+     "extra": {
+      "platform": "ruanyf_weekly",
+      "issue": 418
+     }
+    },
+    {
+     "id": "ruanyf_weekly:yklovepython/halfsize",
+     "source": "ruanyf_weekly",
+     "title": "halfsize",
+     "url": "https://github.com/yklovepython/halfsize",
+     "summary": "开源的命令行工具，将视频文件压缩到指定大小。（@YKLovePython 投稿）",
+     "metric_text": "周刊第 418 期",
+     "metrics": [],
+     "why": "",
+     "extra": {
+      "platform": "ruanyf_weekly",
+      "issue": 418
+     }
+    },
+    {
+     "id": "ruanyf_weekly:heyputer/everything",
+     "source": "ruanyf_weekly",
+     "title": "Everything",
+     "url": "https://github.com/heyputer/everything",
+     "summary": "这个 Everything 项目致力于将全世界所有常用软件都用 AI 重写一遍，目前已经完成了几十种。 这些软件本身或许没什么亮点，但是这个项目的目标实在太惊人，难以想象如果实现了，会是怎样的结果。",
+     "metric_text": "周刊第 417 期",
+     "metrics": [],
+     "why": "",
+     "extra": {
+      "platform": "ruanyf_weekly",
+      "issue": 417
+     }
+    }
+   ]
+  }
+ ],
+ "weekly": null,
+ "usage": {
+  "calls": 3,
+  "charged_usd": 0.0,
+  "failed": [
+   {
+    "source": "github/trending",
+    "reason": "http_402",
+    "detail": "{\"error\":{\"code\":\"quota_exhausted\",\"message\":\"insufficient quota, please top up\",\"request_id\":\"req_e607f58dbcea4221\",\"fault\":\"account\",\"retryable\":false,\"next_steps\":[\"The balance can't pay for this call. Nothing was charged. The account has never topped up; tell the user a first top-up opens at https://everyinfra.com/app#redeem?amount=10 (see `topup`).\"],\"topup\":{\"first_topup\":true,\"amount_usd\":10,\"url\":\"https://everyinfra.com/app#redeem?amount=10\",\"message\":\"This account has never topped up. A"
+   },
+   {
+    "source": "producthunt/trending",
+    "reason": "http_402",
+    "detail": "{\"error\":{\"code\":\"quota_exhausted\",\"message\":\"insufficient quota, please top up\",\"request_id\":\"req_54e95a99639e4467\",\"fault\":\"account\",\"retryable\":false,\"next_steps\":[\"The balance can't pay for this call. Nothing was charged. The account has never topped up; tell the user a first top-up opens at https://everyinfra.com/app#redeem?amount=10 (see `topup`).\"],\"topup\":{\"first_topup\":true,\"amount_usd\":10,\"url\":\"https://everyinfra.com/app#redeem?amount=10\",\"message\":\"This account has never topped up. A"
+   },
+   {
+    "source": "google_news/search",
+    "reason": "http_402",
+    "detail": "{\"error\":{\"code\":\"quota_exhausted\",\"message\":\"insufficient quota, please top up\",\"request_id\":\"req_15961f7fb0a8427c\",\"fault\":\"account\",\"retryable\":false,\"next_steps\":[\"The balance can't pay for this call. Nothing was charged. The account has never topped up; tell the user a first top-up opens at https://everyinfra.com/app#redeem?amount=10 (see `topup`).\"],\"topup\":{\"first_topup\":true,\"amount_usd\":10,\"url\":\"https://everyinfra.com/app#redeem?amount=10\",\"message\":\"This account has never topped up. A"
+   }
+  ]
+ },
+ "index_entry": {
+  "date": "2026-12-06",
+  "title": "EveryInfra Trend Digest · Sun, Dec 6",
+  "keywords": [
+   "从零训练你的 GPT",
+   "2D 游戏开发入门",
+   "Linkit"
+  ],
+  "count": 5
+ }
+}
