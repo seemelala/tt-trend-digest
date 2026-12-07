@@ -1,0 +1,122 @@
+{
+ "version": 1,
+ "date": "2026-12-07",
+ "language": "en",
+ "title": "EveryInfra Trend Digest · Mon, Dec 7",
+ "keywords": [
+  "Overgrown",
+  "scanned",
+  "OpenIDEA"
+ ],
+ "sections": [
+  {
+   "id": "ruanyf_weekly",
+   "label": "周刊项目精选",
+   "icon_url": "",
+   "items": [
+    {
+     "id": "ruanyf_weekly:charliegerard/overgrown",
+     "source": "ruanyf_weekly",
+     "title": "Overgrown",
+     "url": "https://github.com/charliegerard/overgrown",
+     "summary": "这个浏览器插件会让闲置的网页长满藤蔓，再次浏览页面的时候，需要用鼠标砍断藤蔓，参见介绍文章。",
+     "metric_text": "周刊第 417 期",
+     "metrics": [],
+     "why": "",
+     "extra": {
+      "platform": "ruanyf_weekly",
+      "issue": 417
+     }
+    },
+    {
+     "id": "ruanyf_weekly:overflowy/make-look-scanned",
+     "source": "ruanyf_weekly",
+     "title": "make-look-scanned",
+     "url": "https://github.com/overflowy/make-look-scanned",
+     "summary": "一个命令行工具，让 PDF 文件看起来像是通过纸张扫描生成的（上图）。",
+     "metric_text": "周刊第 417 期",
+     "metrics": [],
+     "why": "",
+     "extra": {
+      "platform": "ruanyf_weekly",
+      "issue": 417
+     }
+    },
+    {
+     "id": "ruanyf_weekly:l0ng-ai/openidea",
+     "source": "ruanyf_weekly",
+     "title": "OpenIDEA",
+     "url": "https://github.com/l0ng-ai/openidea",
+     "summary": "一个开源的桌面 IDE，保留 IntelliJ IDEA 的使用习惯，底层用 Rust + Tauri 2 重写。（@l0ng-ai 投稿）",
+     "metric_text": "周刊第 417 期",
+     "metrics": [],
+     "why": "",
+     "extra": {
+      "platform": "ruanyf_weekly",
+      "issue": 417
+     }
+    },
+    {
+     "id": "ruanyf_weekly:oleafly/oleafly",
+     "source": "ruanyf_weekly",
+     "title": "Oleafly",
+     "url": "https://github.com/oleafly/oleafly",
+     "summary": "开源的科研写作编辑器，支持 LaTeX、Typst 和 Markdown，不用单独安装 TeX 发行版。（@prajwal-svm 投稿）",
+     "metric_text": "周刊第 417 期",
+     "metrics": [],
+     "why": "",
+     "extra": {
+      "platform": "ruanyf_weekly",
+      "issue": 417
+     }
+    },
+    {
+     "id": "ruanyf_weekly:99percentpeople/weblink",
+     "source": "ruanyf_weekly",
+     "title": "Weblink",
+     "url": "https://github.com/99percentpeople/weblink",
+     "summary": "开源的 Windows 远程桌面工具，通过浏览器共享远程桌面，并可远程控制鼠标和键盘，支持文件传输、剪贴板共享、聊天及语音视频通话。（@99percentpeople 投稿）",
+     "metric_text": "周刊第 417 期",
+     "metrics": [],
+     "why": "",
+     "extra": {
+      "platform": "ruanyf_weekly",
+      "issue": 417
+     }
+    }
+   ]
+  }
+ ],
+ "weekly": null,
+ "usage": {
+  "calls": 3,
+  "charged_usd": 0.0,
+  "failed": [
+   {
+    "source": "github/trending",
+    "reason": "http_402",
+    "detail": "{\"error\":{\"code\":\"quota_exhausted\",\"message\":\"insufficient quota, please top up\",\"request_id\":\"req_55b5b7f8e361492b\",\"fault\":\"account\",\"retryable\":false,\"next_steps\":[\"The balance can't pay for this call. Nothing was charged. The account has never topped up; tell the user a first top-up opens at https://everyinfra.com/app#redeem?amount=10 (see `topup`).\"],\"topup\":{\"first_topup\":true,\"amount_usd\":10,\"url\":\"https://everyinfra.com/app#redeem?amount=10\",\"message\":\"This account has never topped up. A"
+   },
+   {
+    "source": "producthunt/trending",
+    "reason": "http_402",
+    "detail": "{\"error\":{\"code\":\"quota_exhausted\",\"message\":\"insufficient quota, please top up\",\"request_id\":\"req_5bb27d67143642e6\",\"fault\":\"account\",\"retryable\":false,\"next_steps\":[\"The balance can't pay for this call. Nothing was charged. The account has never topped up; tell the user a first top-up opens at https://everyinfra.com/app#redeem?amount=10 (see `topup`).\"],\"topup\":{\"first_topup\":true,\"amount_usd\":10,\"url\":\"https://everyinfra.com/app#redeem?amount=10\",\"message\":\"This account has never topped up. A"
+   },
+   {
+    "source": "google_news/search",
+    "reason": "http_402",
+    "detail": "{\"error\":{\"code\":\"quota_exhausted\",\"message\":\"insufficient quota, please top up\",\"request_id\":\"req_6432b3502da54027\",\"fault\":\"account\",\"retryable\":false,\"next_steps\":[\"The balance can't pay for this call. Nothing was charged. The account has never topped up; tell the user a first top-up opens at https://everyinfra.com/app#redeem?amount=10 (see `topup`).\"],\"topup\":{\"first_topup\":true,\"amount_usd\":10,\"url\":\"https://everyinfra.com/app#redeem?amount=10\",\"message\":\"This account has never topped up. A"
+   }
+  ]
+ },
+ "index_entry": {
+  "date": "2026-12-07",
+  "title": "EveryInfra Trend Digest · Mon, Dec 7",
+  "keywords": [
+   "Overgrown",
+   "scanned",
+   "OpenIDEA"
+  ],
+  "count": 5
+ }
+}
