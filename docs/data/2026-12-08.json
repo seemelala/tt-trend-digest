@@ -1,0 +1,122 @@
+{
+ "version": 1,
+ "date": "2026-12-08",
+ "language": "en",
+ "title": "EveryInfra Trend Digest · Tue, Dec 8",
+ "keywords": [
+  "Windows",
+  "MenuBarMijia",
+  "无名大叔系统优化工具箱（3z9…"
+ ],
+ "sections": [
+  {
+   "id": "ruanyf_weekly",
+   "label": "周刊项目精选",
+   "icon_url": "",
+   "items": [
+    {
+     "id": "ruanyf_weekly:jryang1997/menubarmijia",
+     "source": "ruanyf_weekly",
+     "title": "MenuBarMijia",
+     "url": "https://github.com/jryang1997/menubarmijia",
+     "summary": "在 Mac 菜单栏与 Win11 托盘里控制米家和 Home Assistant 设备。（@jryang1997 投稿）",
+     "metric_text": "周刊第 417 期",
+     "metrics": [],
+     "why": "",
+     "extra": {
+      "platform": "ruanyf_weekly",
+      "issue": 417
+     }
+    },
+    {
+     "id": "ruanyf_weekly:3z9w/3z9wopt",
+     "source": "ruanyf_weekly",
+     "title": "无名大叔系统优化工具箱（3z9wOpt）",
+     "url": "https://github.com/3z9w/3z9wopt",
+     "summary": "开源的 Windows 系统优化工具箱，包括清理垃圾、管理启动项与驱动等功能，技术栈是 Go + Wails v2 的桌面程序。（@3z9w 投稿）",
+     "metric_text": "周刊第 417 期",
+     "metrics": [],
+     "why": "",
+     "extra": {
+      "platform": "ruanyf_weekly",
+      "issue": 417
+     }
+    },
+    {
+     "id": "ruanyf_weekly:maillab/cloud-mail",
+     "source": "ruanyf_weekly",
+     "title": "Cloud Mail",
+     "url": "https://github.com/maillab/cloud-mail",
+     "summary": "基于 Cloudflare 的一站式邮箱服务平台。只需要一个域名，就可以搭建自己的邮箱服务，可部署到 Cloudflare Workers。（@aslost 投稿）",
+     "metric_text": "周刊第 417 期",
+     "metrics": [],
+     "why": "",
+     "extra": {
+      "platform": "ruanyf_weekly",
+      "issue": 417
+     }
+    },
+    {
+     "id": "ruanyf_weekly:19y/shaiwin",
+     "source": "ruanyf_weekly",
+     "title": "晒窗 ShaiWin",
+     "url": "https://github.com/19y/shaiwin",
+     "summary": "把 Windows 窗口挂到屏幕顶端的一根晾衣绳上，点击后复原。（@19y 投稿）",
+     "metric_text": "周刊第 417 期",
+     "metrics": [],
+     "why": "",
+     "extra": {
+      "platform": "ruanyf_weekly",
+      "issue": 417
+     }
+    },
+    {
+     "id": "ruanyf_weekly:beilunyang/openhongguo",
+     "source": "ruanyf_weekly",
+     "title": "openhongguo",
+     "url": "https://github.com/beilunyang/openhongguo",
+     "summary": "红果短剧（Hongguo）的非官方匿名 SDK，提供 Go、Node.js、Android、iOS、React Native 和 Flutter 版本。（@beilunyang 投稿）",
+     "metric_text": "周刊第 417 期",
+     "metrics": [],
+     "why": "",
+     "extra": {
+      "platform": "ruanyf_weekly",
+      "issue": 417
+     }
+    }
+   ]
+  }
+ ],
+ "weekly": null,
+ "usage": {
+  "calls": 3,
+  "charged_usd": 0.0,
+  "failed": [
+   {
+    "source": "github/trending",
+    "reason": "http_402",
+    "detail": "{\"error\":{\"code\":\"quota_exhausted\",\"message\":\"insufficient quota, please top up\",\"request_id\":\"req_a1a5b4cc79f6452b\",\"fault\":\"account\",\"retryable\":false,\"next_steps\":[\"The balance can't pay for this call. Nothing was charged. The account has never topped up; tell the user a first top-up opens at https://everyinfra.com/app#redeem?amount=10 (see `topup`).\"],\"topup\":{\"first_topup\":true,\"amount_usd\":10,\"url\":\"https://everyinfra.com/app#redeem?amount=10\",\"message\":\"This account has never topped up. A"
+   },
+   {
+    "source": "producthunt/trending",
+    "reason": "http_402",
+    "detail": "{\"error\":{\"code\":\"quota_exhausted\",\"message\":\"insufficient quota, please top up\",\"request_id\":\"req_88f0ecb166a646de\",\"fault\":\"account\",\"retryable\":false,\"next_steps\":[\"The balance can't pay for this call. Nothing was charged. The account has never topped up; tell the user a first top-up opens at https://everyinfra.com/app#redeem?amount=10 (see `topup`).\"],\"topup\":{\"first_topup\":true,\"amount_usd\":10,\"url\":\"https://everyinfra.com/app#redeem?amount=10\",\"message\":\"This account has never topped up. A"
+   },
+   {
+    "source": "google_news/search",
+    "reason": "http_402",
+    "detail": "{\"error\":{\"code\":\"quota_exhausted\",\"message\":\"insufficient quota, please top up\",\"request_id\":\"req_f05ac71f37864b3a\",\"fault\":\"account\",\"retryable\":false,\"next_steps\":[\"The balance can't pay for this call. Nothing was charged. The account has never topped up; tell the user a first top-up opens at https://everyinfra.com/app#redeem?amount=10 (see `topup`).\"],\"topup\":{\"first_topup\":true,\"amount_usd\":10,\"url\":\"https://everyinfra.com/app#redeem?amount=10\",\"message\":\"This account has never topped up. A"
+   }
+  ]
+ },
+ "index_entry": {
+  "date": "2026-12-08",
+  "title": "EveryInfra Trend Digest · Tue, Dec 8",
+  "keywords": [
+   "Windows",
+   "MenuBarMijia",
+   "无名大叔系统优化工具箱（3z9…"
+  ],
+  "count": 5
+ }
+}
