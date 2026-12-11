@@ -1,0 +1,122 @@
+{
+ "version": 1,
+ "date": "2026-12-12",
+ "language": "en",
+ "title": "EveryInfra Trend Digest · Sat, Dec 12",
+ "keywords": [
+  "meta",
+  "SwiftCrossUI",
+  "Weavon"
+ ],
+ "sections": [
+  {
+   "id": "ruanyf_weekly",
+   "label": "周刊项目精选",
+   "icon_url": "",
+   "items": [
+    {
+     "id": "ruanyf_weekly:gitkb/meta",
+     "source": "ruanyf_weekly",
+     "title": "meta",
+     "url": "https://github.com/gitkb/meta",
+     "summary": "一个管理多 Git 仓库的工具，它可以让关联项目不必放在一个 monorepo 里面，而是作为多个独立仓库进行统一管理。",
+     "metric_text": "周刊第 423 期",
+     "metrics": [],
+     "why": "",
+     "extra": {
+      "platform": "ruanyf_weekly",
+      "issue": 423
+     }
+    },
+    {
+     "id": "ruanyf_weekly:moreswift/swift-cross-ui",
+     "source": "ruanyf_weekly",
+     "title": "SwiftCrossUI",
+     "url": "https://github.com/moreswift/swift-cross-ui",
+     "summary": "一套跨平台的 UI 组件，用来通过 Swift 语言，为各种桌面和手机系统，生成原生的图形界面应用。",
+     "metric_text": "周刊第 423 期",
+     "metrics": [],
+     "why": "",
+     "extra": {
+      "platform": "ruanyf_weekly",
+      "issue": 423
+     }
+    },
+    {
+     "id": "ruanyf_weekly:weavon/weavon",
+     "source": "ruanyf_weekly",
+     "title": "Weavon",
+     "url": "https://github.com/weavon/weavon",
+     "summary": "一个命令行工具，用来转换文档格式，支持 Markdown、Word、HTML、LaTeX、PDF 等数十种格式互转，可以充当 Pandoc 的替代品。",
+     "metric_text": "周刊第 423 期",
+     "metrics": [],
+     "why": "",
+     "extra": {
+      "platform": "ruanyf_weekly",
+      "issue": 423
+     }
+    },
+    {
+     "id": "ruanyf_weekly:jordond/dfdu",
+     "source": "ruanyf_weekly",
+     "title": "dfdu",
+     "url": "https://github.com/jordond/dfdu",
+     "summary": "一个终端应用，可视化展示磁盘占用情况。",
+     "metric_text": "周刊第 423 期",
+     "metrics": [],
+     "why": "",
+     "extra": {
+      "platform": "ruanyf_weekly",
+      "issue": 423
+     }
+    },
+    {
+     "id": "ruanyf_weekly:ismoshushi/mocast",
+     "source": "ruanyf_weekly",
+     "title": "MoCast",
+     "url": "https://github.com/ismoshushi/mocast",
+     "summary": "安卓的播客客户端，把订阅、播放、字幕、翻译放在一起，可以为英文播客生成中文字幕。（@ismoshushi 投稿）",
+     "metric_text": "周刊第 423 期",
+     "metrics": [],
+     "why": "",
+     "extra": {
+      "platform": "ruanyf_weekly",
+      "issue": 423
+     }
+    }
+   ]
+  }
+ ],
+ "weekly": null,
+ "usage": {
+  "calls": 3,
+  "charged_usd": 0.0,
+  "failed": [
+   {
+    "source": "github/trending",
+    "reason": "http_402",
+    "detail": "{\"error\":{\"code\":\"quota_exhausted\",\"message\":\"insufficient quota, please top up\",\"request_id\":\"req_d32688b3e8924c44\",\"fault\":\"account\",\"retryable\":false,\"next_steps\":[\"The balance can't pay for this call. Nothing was charged. The account has never topped up; tell the user a first top-up opens at https://everyinfra.com/app#redeem?amount=10 (see `topup`).\"],\"topup\":{\"first_topup\":true,\"amount_usd\":10,\"url\":\"https://everyinfra.com/app#redeem?amount=10\",\"message\":\"This account has never topped up. A"
+   },
+   {
+    "source": "producthunt/trending",
+    "reason": "http_402",
+    "detail": "{\"error\":{\"code\":\"quota_exhausted\",\"message\":\"insufficient quota, please top up\",\"request_id\":\"req_9ec840727a21479d\",\"fault\":\"account\",\"retryable\":false,\"next_steps\":[\"The balance can't pay for this call. Nothing was charged. The account has never topped up; tell the user a first top-up opens at https://everyinfra.com/app#redeem?amount=10 (see `topup`).\"],\"topup\":{\"first_topup\":true,\"amount_usd\":10,\"url\":\"https://everyinfra.com/app#redeem?amount=10\",\"message\":\"This account has never topped up. A"
+   },
+   {
+    "source": "google_news/search",
+    "reason": "http_402",
+    "detail": "{\"error\":{\"code\":\"quota_exhausted\",\"message\":\"insufficient quota, please top up\",\"request_id\":\"req_2a97ec5444674351\",\"fault\":\"account\",\"retryable\":false,\"next_steps\":[\"The balance can't pay for this call. Nothing was charged. The account has never topped up; tell the user a first top-up opens at https://everyinfra.com/app#redeem?amount=10 (see `topup`).\"],\"topup\":{\"first_topup\":true,\"amount_usd\":10,\"url\":\"https://everyinfra.com/app#redeem?amount=10\",\"message\":\"This account has never topped up. A"
+   }
+  ]
+ },
+ "index_entry": {
+  "date": "2026-12-12",
+  "title": "EveryInfra Trend Digest · Sat, Dec 12",
+  "keywords": [
+   "meta",
+   "SwiftCrossUI",
+   "Weavon"
+  ],
+  "count": 5
+ }
+}
