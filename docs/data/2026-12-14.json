@@ -1,0 +1,122 @@
+{
+ "version": 1,
+ "date": "2026-12-14",
+ "language": "en",
+ "title": "EveryInfra Trend Digest · Mon, Dec 14",
+ "keywords": [
+  "GitStride",
+  "Frostline",
+  "唐诗 GPT"
+ ],
+ "sections": [
+  {
+   "id": "ruanyf_weekly",
+   "label": "周刊项目精选",
+   "icon_url": "",
+   "items": [
+    {
+     "id": "ruanyf_weekly:zwyyy456/gitstride",
+     "source": "ruanyf_weekly",
+     "title": "GitStride",
+     "url": "https://github.com/zwyyy456/gitstride",
+     "summary": "iOS/macOS 应用，GitHub Projects 的客户端，用 GitHub Projects 来管理项目。（@zwyyy456 投稿）",
+     "metric_text": "周刊第 423 期",
+     "metrics": [],
+     "why": "",
+     "extra": {
+      "platform": "ruanyf_weekly",
+      "issue": 423
+     }
+    },
+    {
+     "id": "ruanyf_weekly:yvsleyen00941/frostline",
+     "source": "ruanyf_weekly",
+     "title": "Frostline",
+     "url": "https://github.com/yvsleyen00941/frostline",
+     "summary": "一个 Mac/Win 应用，让桌面下雪，落在每个打开的窗口顶部，慢慢积厚；每隔一段时间，一辆红色的小铲车会开过来铲雪。（@Yvsleyen00941 投稿）",
+     "metric_text": "周刊第 423 期",
+     "metrics": [],
+     "why": "",
+     "extra": {
+      "platform": "ruanyf_weekly",
+      "issue": 423
+     }
+    },
+    {
+     "id": "ruanyf_weekly:zhushen12580/tangshi-gpt",
+     "source": "ruanyf_weekly",
+     "title": "唐诗 GPT",
+     "url": "https://github.com/zhushen12580/tangshi-gpt",
+     "summary": "在浏览器里，用唐诗训练一个模型，让它学会写唐诗，训练过程可视化显示，适合想直观了解 GPT 训练过程的人。（@zhushen12580 投稿）",
+     "metric_text": "周刊第 423 期",
+     "metrics": [],
+     "why": "",
+     "extra": {
+      "platform": "ruanyf_weekly",
+      "issue": 423
+     }
+    },
+    {
+     "id": "ruanyf_weekly:wx4766/html-to-video",
+     "source": "ruanyf_weekly",
+     "title": "html-to-video",
+     "url": "https://github.com/wx4766/html-to-video",
+     "summary": "一个把 HTML 网页动画逐帧渲染成 MP4 视频的命令行工具。（@wx4766 投稿）",
+     "metric_text": "周刊第 416 期",
+     "metrics": [],
+     "why": "",
+     "extra": {
+      "platform": "ruanyf_weekly",
+      "issue": 416
+     }
+    },
+    {
+     "id": "ruanyf_weekly:hyphy-void/parcel",
+     "source": "ruanyf_weekly",
+     "title": "Parcel",
+     "url": "https://github.com/hyphy-void/parcel",
+     "summary": "基于 Cloudflare Worker 环境的临时文件分享应用，上传文件后生成加密的分享链接，到期自动清理。（@hyphy-void 投稿）",
+     "metric_text": "周刊第 416 期",
+     "metrics": [],
+     "why": "",
+     "extra": {
+      "platform": "ruanyf_weekly",
+      "issue": 416
+     }
+    }
+   ]
+  }
+ ],
+ "weekly": null,
+ "usage": {
+  "calls": 3,
+  "charged_usd": 0.0,
+  "failed": [
+   {
+    "source": "github/trending",
+    "reason": "http_402",
+    "detail": "{\"error\":{\"code\":\"quota_exhausted\",\"message\":\"insufficient quota, please top up\",\"request_id\":\"req_f263d44906274656\",\"fault\":\"account\",\"retryable\":false,\"next_steps\":[\"The balance can't pay for this call. Nothing was charged. The account has never topped up; tell the user a first top-up opens at https://everyinfra.com/app#redeem?amount=10 (see `topup`).\"],\"topup\":{\"first_topup\":true,\"amount_usd\":10,\"url\":\"https://everyinfra.com/app#redeem?amount=10\",\"message\":\"This account has never topped up. A"
+   },
+   {
+    "source": "producthunt/trending",
+    "reason": "http_402",
+    "detail": "{\"error\":{\"code\":\"quota_exhausted\",\"message\":\"insufficient quota, please top up\",\"request_id\":\"req_0ff596c56df048bf\",\"fault\":\"account\",\"retryable\":false,\"next_steps\":[\"The balance can't pay for this call. Nothing was charged. The account has never topped up; tell the user a first top-up opens at https://everyinfra.com/app#redeem?amount=10 (see `topup`).\"],\"topup\":{\"first_topup\":true,\"amount_usd\":10,\"url\":\"https://everyinfra.com/app#redeem?amount=10\",\"message\":\"This account has never topped up. A"
+   },
+   {
+    "source": "google_news/search",
+    "reason": "http_402",
+    "detail": "{\"error\":{\"code\":\"quota_exhausted\",\"message\":\"insufficient quota, please top up\",\"request_id\":\"req_c9c195c3601f4cba\",\"fault\":\"account\",\"retryable\":false,\"next_steps\":[\"The balance can't pay for this call. Nothing was charged. The account has never topped up; tell the user a first top-up opens at https://everyinfra.com/app#redeem?amount=10 (see `topup`).\"],\"topup\":{\"first_topup\":true,\"amount_usd\":10,\"url\":\"https://everyinfra.com/app#redeem?amount=10\",\"message\":\"This account has never topped up. A"
+   }
+  ]
+ },
+ "index_entry": {
+  "date": "2026-12-14",
+  "title": "EveryInfra Trend Digest · Mon, Dec 14",
+  "keywords": [
+   "GitStride",
+   "Frostline",
+   "唐诗 GPT"
+  ],
+  "count": 5
+ }
+}

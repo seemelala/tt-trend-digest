@@ -2,13 +2,13 @@
  "repository": "seemelala/tt-trend-digest",
  "seen": {},
  "snapshots": {
-  "2026-12-06": {},
   "2026-12-07": {},
   "2026-12-08": {},
   "2026-12-09": {},
   "2026-12-10": {},
   "2026-12-12": {},
-  "2026-12-13": {}
+  "2026-12-13": {},
+  "2026-12-14": {}
  },
  "version": 1,
  "weekly_project_history": {
@@ -46,6 +46,7 @@
   "ruanyf_weekly:harrison-yuan/voxril": "2026-12-13",
   "ruanyf_weekly:heartleo/zlib": "2026-12-02",
   "ruanyf_weekly:heyputer/everything": "2026-12-06",
+  "ruanyf_weekly:hyphy-void/parcel": "2026-12-14",
   "ruanyf_weekly:ismoshushi/mocast": "2026-12-12",
   "ruanyf_weekly:ivan666jjj/yuanmingyuan-restoration": "2026-11-28",
   "ruanyf_weekly:ixiehao/ezntfs": "2026-12-13",
@@ -92,10 +93,14 @@
   "ruanyf_weekly:wasi-master/13ft": "2026-11-25",
   "ruanyf_weekly:weavon/weavon": "2026-12-12",
   "ruanyf_weekly:woodti/noda": "2026-12-13",
+  "ruanyf_weekly:wx4766/html-to-video": "2026-12-14",
   "ruanyf_weekly:wzc520pyfm/gen-ai-pose-image": "2026-12-03",
   "ruanyf_weekly:xautlx/doti-kids-router": "2026-12-04",
   "ruanyf_weekly:xiangc579/md-vault": "2026-12-02",
   "ruanyf_weekly:xinglingqaq/uptimepolaris": "2026-11-27",
-  "ruanyf_weekly:yklovepython/halfsize": "2026-12-06"
+  "ruanyf_weekly:yklovepython/halfsize": "2026-12-06",
+  "ruanyf_weekly:yvsleyen00941/frostline": "2026-12-14",
+  "ruanyf_weekly:zhushen12580/tangshi-gpt": "2026-12-14",
+  "ruanyf_weekly:zwyyy456/gitstride": "2026-12-14"
  }
 }
