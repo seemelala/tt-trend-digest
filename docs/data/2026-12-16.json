@@ -1,0 +1,122 @@
+{
+ "version": 1,
+ "date": "2026-12-16",
+ "language": "en",
+ "title": "EveryInfra Trend Digest · Wed, Dec 16",
+ "keywords": [
+  "douban",
+  "wol",
+  "学习 Vim"
+ ],
+ "sections": [
+  {
+   "id": "ruanyf_weekly",
+   "label": "周刊项目精选",
+   "icon_url": "",
+   "items": [
+    {
+     "id": "ruanyf_weekly:marvae/douban-cli",
+     "source": "ruanyf_weekly",
+     "title": "douban-cli",
+     "url": "https://github.com/marvae/douban-cli",
+     "summary": "豆瓣的非官方命令行客户端，可以用来获取电影、剧集、图书的数据。（@Marvae 投稿）",
+     "metric_text": "周刊第 416 期",
+     "metrics": [],
+     "why": "",
+     "extra": {
+      "platform": "ruanyf_weekly",
+      "issue": 416
+     }
+    },
+    {
+     "id": "ruanyf_weekly:trugamr/wol",
+     "source": "ruanyf_weekly",
+     "title": "wol",
+     "url": "https://github.com/trugamr/wol",
+     "summary": "一个命令行工具，可以通过命令行或 Web 界面，唤醒当前局域网里面某台正在休眠的计算机。",
+     "metric_text": "周刊第 416 期",
+     "metrics": [],
+     "why": "",
+     "extra": {
+      "platform": "ruanyf_weekly",
+      "issue": 416
+     }
+    },
+    {
+     "id": "ruanyf_weekly:iggredible/learn-vim",
+     "source": "ruanyf_weekly",
+     "title": "学习 Vim",
+     "url": "https://github.com/iggredible/learn-vim",
+     "summary": "一个开源的 Vim 编辑器教程，这是英文版。另有中文版。",
+     "metric_text": "周刊第 416 期",
+     "metrics": [],
+     "why": "",
+     "extra": {
+      "platform": "ruanyf_weekly",
+      "issue": 416
+     }
+    },
+    {
+     "id": "ruanyf_weekly:morluto/rea",
+     "source": "ruanyf_weekly",
+     "title": "REA",
+     "url": "https://github.com/morluto/rea",
+     "summary": "最近世界级的热点项目，GitHub 近20万颗星，使用 AI 进行逆向工程，根据原始应用的二进制文件，重新实现出一个 AI 重写的版本。 由于 AI 现在可以从二进制文件逆向工程复刻出原始软件，网友…",
+     "metric_text": "周刊第 415 期",
+     "metrics": [],
+     "why": "",
+     "extra": {
+      "platform": "ruanyf_weekly",
+      "issue": 415
+     }
+    },
+    {
+     "id": "ruanyf_weekly:pingdotgg/ts-rust",
+     "source": "ruanyf_weekly",
+     "title": "ts-rust",
+     "url": "https://github.com/pingdotgg/ts-rust",
+     "summary": "网友使用 AI 实现的 Rust 语言写的 TypeScript 编译器，据说100%兼容官方编译器。",
+     "metric_text": "周刊第 415 期",
+     "metrics": [],
+     "why": "",
+     "extra": {
+      "platform": "ruanyf_weekly",
+      "issue": 415
+     }
+    }
+   ]
+  }
+ ],
+ "weekly": null,
+ "usage": {
+  "calls": 3,
+  "charged_usd": 0.0,
+  "failed": [
+   {
+    "source": "github/trending",
+    "reason": "http_402",
+    "detail": "{\"error\":{\"code\":\"quota_exhausted\",\"message\":\"insufficient quota, please top up\",\"request_id\":\"req_ae6ff6e02f1f43c1\",\"fault\":\"account\",\"retryable\":false,\"next_steps\":[\"The balance can't pay for this call. Nothing was charged. The account has never topped up; tell the user a first top-up opens at https://everyinfra.com/app#redeem?amount=10 (see `topup`).\"],\"topup\":{\"first_topup\":true,\"amount_usd\":10,\"url\":\"https://everyinfra.com/app#redeem?amount=10\",\"message\":\"This account has never topped up. A"
+   },
+   {
+    "source": "producthunt/trending",
+    "reason": "http_402",
+    "detail": "{\"error\":{\"code\":\"quota_exhausted\",\"message\":\"insufficient quota, please top up\",\"request_id\":\"req_50e5d526bde34d97\",\"fault\":\"account\",\"retryable\":false,\"next_steps\":[\"The balance can't pay for this call. Nothing was charged. The account has never topped up; tell the user a first top-up opens at https://everyinfra.com/app#redeem?amount=10 (see `topup`).\"],\"topup\":{\"first_topup\":true,\"amount_usd\":10,\"url\":\"https://everyinfra.com/app#redeem?amount=10\",\"message\":\"This account has never topped up. A"
+   },
+   {
+    "source": "google_news/search",
+    "reason": "http_402",
+    "detail": "{\"error\":{\"code\":\"quota_exhausted\",\"message\":\"insufficient quota, please top up\",\"request_id\":\"req_b50f357279d34ca9\",\"fault\":\"account\",\"retryable\":false,\"next_steps\":[\"The balance can't pay for this call. Nothing was charged. The account has never topped up; tell the user a first top-up opens at https://everyinfra.com/app#redeem?amount=10 (see `topup`).\"],\"topup\":{\"first_topup\":true,\"amount_usd\":10,\"url\":\"https://everyinfra.com/app#redeem?amount=10\",\"message\":\"This account has never topped up. A"
+   }
+  ]
+ },
+ "index_entry": {
+  "date": "2026-12-16",
+  "title": "EveryInfra Trend Digest · Wed, Dec 16",
+  "keywords": [
+   "douban",
+   "wol",
+   "学习 Vim"
+  ],
+  "count": 5
+ }
+}
