@@ -1,0 +1,122 @@
+{
+ "version": 1,
+ "date": "2026-12-17",
+ "language": "en",
+ "title": "EveryInfra Trend Digest · Thu, Dec 17",
+ "keywords": [
+  "Doory",
+  "HeadOrbit",
+  "qrypt"
+ ],
+ "sections": [
+  {
+   "id": "ruanyf_weekly",
+   "label": "周刊项目精选",
+   "icon_url": "",
+   "items": [
+    {
+     "id": "ruanyf_weekly:shaongitbd/doory",
+     "source": "ruanyf_weekly",
+     "title": "Doory",
+     "url": "https://github.com/shaongitbd/doory",
+     "summary": "浏览器里的平面设计工具，目标是成为开源的 Canva 替代品。目前，内置的模板较少，只有10个。",
+     "metric_text": "周刊第 415 期",
+     "metrics": [],
+     "why": "",
+     "extra": {
+      "platform": "ruanyf_weekly",
+      "issue": 415
+     }
+    },
+    {
+     "id": "ruanyf_weekly:cogria-ai/headorbit",
+     "source": "ruanyf_weekly",
+     "title": "HeadOrbit",
+     "url": "https://github.com/cogria-ai/headorbit",
+     "summary": "通过 AirPods 内置的运动传感器，让耳机感应头部和颈部动作，从而实现点头、摇头、颈部移动来操作 Mac 电脑，不需要用到摄像头。（@cogria 投稿）",
+     "metric_text": "周刊第 415 期",
+     "metrics": [],
+     "why": "",
+     "extra": {
+      "platform": "ruanyf_weekly",
+      "issue": 415
+     }
+    },
+    {
+     "id": "ruanyf_weekly:yinzhenyu-su/qrypt",
+     "source": "ruanyf_weekly",
+     "title": "qrypt",
+     "url": "https://github.com/yinzhenyu-su/qrypt",
+     "summary": "将网盘挂载成本地文件夹，跨平台的命令行工具，支持挂载国内主要网盘。（@yinzhenyu-su 投稿）",
+     "metric_text": "周刊第 415 期",
+     "metrics": [],
+     "why": "",
+     "extra": {
+      "platform": "ruanyf_weekly",
+      "issue": 415
+     }
+    },
+    {
+     "id": "ruanyf_weekly:aozorae/edgessh",
+     "source": "ruanyf_weekly",
+     "title": "EdgeSSH",
+     "url": "https://github.com/aozorae/edgessh",
+     "summary": "基于 Cloudflare 的 VPS 虚拟主机管理平台，支持在网页上 SSH 登录管理你的各种 VPS 主机。（@aozorae 投稿）",
+     "metric_text": "周刊第 415 期",
+     "metrics": [],
+     "why": "",
+     "extra": {
+      "platform": "ruanyf_weekly",
+      "issue": 415
+     }
+    },
+    {
+     "id": "ruanyf_weekly:vicanso/charts-rs",
+     "source": "ruanyf_weekly",
+     "title": "charts-rs",
+     "url": "https://github.com/vicanso/charts-rs",
+     "summary": "用 Rust 编写的图表库，不依赖浏览器和 Node.js，直接得到 SVG 和图片文件，图表语法借鉴 ECharts。（@vicanso 投稿）",
+     "metric_text": "周刊第 415 期",
+     "metrics": [],
+     "why": "",
+     "extra": {
+      "platform": "ruanyf_weekly",
+      "issue": 415
+     }
+    }
+   ]
+  }
+ ],
+ "weekly": null,
+ "usage": {
+  "calls": 3,
+  "charged_usd": 0.0,
+  "failed": [
+   {
+    "source": "github/trending",
+    "reason": "http_402",
+    "detail": "{\"error\":{\"code\":\"quota_exhausted\",\"message\":\"insufficient quota, please top up\",\"request_id\":\"req_af15ad2c537e48b8\",\"fault\":\"account\",\"retryable\":false,\"next_steps\":[\"The balance can't pay for this call. Nothing was charged. The account has never topped up; tell the user a first top-up opens at https://everyinfra.com/app#redeem?amount=10 (see `topup`).\"],\"topup\":{\"first_topup\":true,\"amount_usd\":10,\"url\":\"https://everyinfra.com/app#redeem?amount=10\",\"message\":\"This account has never topped up. A"
+   },
+   {
+    "source": "producthunt/trending",
+    "reason": "http_402",
+    "detail": "{\"error\":{\"code\":\"quota_exhausted\",\"message\":\"insufficient quota, please top up\",\"request_id\":\"req_40871f589689468b\",\"fault\":\"account\",\"retryable\":false,\"next_steps\":[\"The balance can't pay for this call. Nothing was charged. The account has never topped up; tell the user a first top-up opens at https://everyinfra.com/app#redeem?amount=10 (see `topup`).\"],\"topup\":{\"first_topup\":true,\"amount_usd\":10,\"url\":\"https://everyinfra.com/app#redeem?amount=10\",\"message\":\"This account has never topped up. A"
+   },
+   {
+    "source": "google_news/search",
+    "reason": "http_402",
+    "detail": "{\"error\":{\"code\":\"quota_exhausted\",\"message\":\"insufficient quota, please top up\",\"request_id\":\"req_cc0fe65bf2754ebb\",\"fault\":\"account\",\"retryable\":false,\"next_steps\":[\"The balance can't pay for this call. Nothing was charged. The account has never topped up; tell the user a first top-up opens at https://everyinfra.com/app#redeem?amount=10 (see `topup`).\"],\"topup\":{\"first_topup\":true,\"amount_usd\":10,\"url\":\"https://everyinfra.com/app#redeem?amount=10\",\"message\":\"This account has never topped up. A"
+   }
+  ]
+ },
+ "index_entry": {
+  "date": "2026-12-17",
+  "title": "EveryInfra Trend Digest · Thu, Dec 17",
+  "keywords": [
+   "Doory",
+   "HeadOrbit",
+   "qrypt"
+  ],
+  "count": 5
+ }
+}
