@@ -1,0 +1,122 @@
+{
+ "version": 1,
+ "date": "2026-12-18",
+ "language": "en",
+ "title": "EveryInfra Trend Digest · Fri, Dec 18",
+ "keywords": [
+  "Rust",
+  "RSCode",
+  "Termina"
+ ],
+ "sections": [
+  {
+   "id": "ruanyf_weekly",
+   "label": "周刊项目精选",
+   "icon_url": "",
+   "items": [
+    {
+     "id": "ruanyf_weekly:rokartur/rscode",
+     "source": "ruanyf_weekly",
+     "title": "RSCode",
+     "url": "https://github.com/rokartur/rscode",
+     "summary": "使用 Rust 语言重写的 VS Code，据说一致性超过95%。",
+     "metric_text": "周刊第 424 期",
+     "metrics": [],
+     "why": "",
+     "extra": {
+      "platform": "ruanyf_weekly",
+      "issue": 424
+     }
+    },
+    {
+     "id": "ruanyf_weekly:lyra-language/termina",
+     "source": "ruanyf_weekly",
+     "title": "Termina",
+     "url": "https://github.com/lyra-language/termina",
+     "summary": "一个终端模拟器，特点就是它的命令行是真正的文本编辑器，输入都在窗口底部的输入框，编辑完成后，命令才传给提示符，参见这篇介绍文章。",
+     "metric_text": "周刊第 424 期",
+     "metrics": [],
+     "why": "",
+     "extra": {
+      "platform": "ruanyf_weekly",
+      "issue": 424
+     }
+    },
+    {
+     "id": "ruanyf_weekly:mengdehong/giligili",
+     "source": "ruanyf_weekly",
+     "title": "GiliGili",
+     "url": "https://github.com/mengdehong/giligili",
+     "summary": "Rust 和 GPUI 构建的第三方哔哩哔哩的跨平台桌面客户端，资源占用低。（@mengdehong 投稿）",
+     "metric_text": "周刊第 424 期",
+     "metrics": [],
+     "why": "",
+     "extra": {
+      "platform": "ruanyf_weekly",
+      "issue": 424
+     }
+    },
+    {
+     "id": "ruanyf_weekly:dreamt-deer-waking-fish/galasphere-2027",
+     "source": "ruanyf_weekly",
+     "title": "GalaSphere 2027",
+     "url": "https://github.com/dreamt-deer-waking-fish/galasphere-2027",
+     "summary": "3D 球体年会抽奖大屏，可离线使用。（@Dreamt-Deer-Waking-Fish 投稿）",
+     "metric_text": "周刊第 424 期",
+     "metrics": [],
+     "why": "",
+     "extra": {
+      "platform": "ruanyf_weekly",
+      "issue": 424
+     }
+    },
+    {
+     "id": "ruanyf_weekly:chiehmin/miband-pulse",
+     "source": "ruanyf_weekly",
+     "title": "MiBand Pulse",
+     "url": "https://github.com/chiehmin/miband-pulse",
+     "summary": "小米手环已经采集了夜间 HRV、静息心率、血氧、睡眠分期这些底层数据，但在官方 App 没有很好展示，这个开源安卓/iOS App 把这些数据展示出来。（@chiehmin 投稿）",
+     "metric_text": "周刊第 424 期",
+     "metrics": [],
+     "why": "",
+     "extra": {
+      "platform": "ruanyf_weekly",
+      "issue": 424
+     }
+    }
+   ]
+  }
+ ],
+ "weekly": null,
+ "usage": {
+  "calls": 3,
+  "charged_usd": 0.0,
+  "failed": [
+   {
+    "source": "github/trending",
+    "reason": "http_402",
+    "detail": "{\"error\":{\"code\":\"quota_exhausted\",\"message\":\"insufficient quota, please top up\",\"request_id\":\"req_af17bf2915844fd3\",\"fault\":\"account\",\"retryable\":false,\"next_steps\":[\"The balance can't pay for this call. Nothing was charged. The account has never topped up; tell the user a first top-up opens at https://everyinfra.com/app#redeem?amount=10 (see `topup`).\"],\"topup\":{\"first_topup\":true,\"amount_usd\":10,\"url\":\"https://everyinfra.com/app#redeem?amount=10\",\"message\":\"This account has never topped up. A"
+   },
+   {
+    "source": "producthunt/trending",
+    "reason": "http_402",
+    "detail": "{\"error\":{\"code\":\"quota_exhausted\",\"message\":\"insufficient quota, please top up\",\"request_id\":\"req_9f213a829044451f\",\"fault\":\"account\",\"retryable\":false,\"next_steps\":[\"The balance can't pay for this call. Nothing was charged. The account has never topped up; tell the user a first top-up opens at https://everyinfra.com/app#redeem?amount=10 (see `topup`).\"],\"topup\":{\"first_topup\":true,\"amount_usd\":10,\"url\":\"https://everyinfra.com/app#redeem?amount=10\",\"message\":\"This account has never topped up. A"
+   },
+   {
+    "source": "google_news/search",
+    "reason": "http_402",
+    "detail": "{\"error\":{\"code\":\"quota_exhausted\",\"message\":\"insufficient quota, please top up\",\"request_id\":\"req_a7e13a78fc204fe8\",\"fault\":\"account\",\"retryable\":false,\"next_steps\":[\"The balance can't pay for this call. Nothing was charged. The account has never topped up; tell the user a first top-up opens at https://everyinfra.com/app#redeem?amount=10 (see `topup`).\"],\"topup\":{\"first_topup\":true,\"amount_usd\":10,\"url\":\"https://everyinfra.com/app#redeem?amount=10\",\"message\":\"This account has never topped up. A"
+   }
+  ]
+ },
+ "index_entry": {
+  "date": "2026-12-18",
+  "title": "EveryInfra Trend Digest · Fri, Dec 18",
+  "keywords": [
+   "Rust",
+   "RSCode",
+   "Termina"
+  ],
+  "count": 5
+ }
+}
