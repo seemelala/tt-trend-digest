@@ -1,0 +1,122 @@
+{
+ "version": 1,
+ "date": "2026-12-19",
+ "language": "en",
+ "title": "EveryInfra Trend Digest · Sat, Dec 19",
+ "keywords": [
+  "DiffTape",
+  "Lightweight",
+  "信语 OpenBoard"
+ ],
+ "sections": [
+  {
+   "id": "ruanyf_weekly",
+   "label": "周刊项目精选",
+   "icon_url": "",
+   "items": [
+    {
+     "id": "ruanyf_weekly:hugohong258/difftape",
+     "source": "ruanyf_weekly",
+     "title": "DiffTape",
+     "url": "https://github.com/hugohong258/difftape",
+     "summary": "将代码 Diff 变成一段 SVG 动画。（@Hugohong258 投稿）",
+     "metric_text": "周刊第 424 期",
+     "metrics": [],
+     "why": "",
+     "extra": {
+      "platform": "ruanyf_weekly",
+      "issue": 424
+     }
+    },
+    {
+     "id": "ruanyf_weekly:gfddmw/lightweight-srt",
+     "source": "ruanyf_weekly",
+     "title": "Lightweight-SRT",
+     "url": "https://github.com/gfddmw/lightweight-srt",
+     "summary": "纯离线使用的手语翻译安卓 App。（@gfddmw 投稿）",
+     "metric_text": "周刊第 424 期",
+     "metrics": [],
+     "why": "",
+     "extra": {
+      "platform": "ruanyf_weekly",
+      "issue": 424
+     }
+    },
+    {
+     "id": "ruanyf_weekly:openboard-chat/openboard",
+     "source": "ruanyf_weekly",
+     "title": "信语 OpenBoard",
+     "url": "https://github.com/openboard-chat/openboard",
+     "summary": "自托管的即时通信软件，可以跑在 Cloudflare Workers，提供 Android / 鸿蒙 / Windows / Linux / Web 客户端。（@openboard-chat 投稿）",
+     "metric_text": "周刊第 424 期",
+     "metrics": [],
+     "why": "",
+     "extra": {
+      "platform": "ruanyf_weekly",
+      "issue": 424
+     }
+    },
+    {
+     "id": "ruanyf_weekly:holynova/photo-breakout",
+     "source": "ruanyf_weekly",
+     "title": "破框",
+     "url": "https://github.com/holynova/photo-breakout",
+     "summary": "为照片添加背景网格，做出人物\"跃出\"网格的效果。（@holynova 投稿）",
+     "metric_text": "周刊第 424 期",
+     "metrics": [],
+     "why": "",
+     "extra": {
+      "platform": "ruanyf_weekly",
+      "issue": 424
+     }
+    },
+    {
+     "id": "ruanyf_weekly:coneshare/coneshare",
+     "source": "ruanyf_weekly",
+     "title": "coneshare",
+     "url": "https://github.com/coneshare/coneshare",
+     "summary": "一个自托管的文档分享工具，可以了解对方有没有打开、每一页停留了多久，还有动态水印防转发/防截图。（@xiez 投稿）",
+     "metric_text": "周刊第 424 期",
+     "metrics": [],
+     "why": "",
+     "extra": {
+      "platform": "ruanyf_weekly",
+      "issue": 424
+     }
+    }
+   ]
+  }
+ ],
+ "weekly": null,
+ "usage": {
+  "calls": 3,
+  "charged_usd": 0.0,
+  "failed": [
+   {
+    "source": "github/trending",
+    "reason": "http_402",
+    "detail": "{\"error\":{\"code\":\"quota_exhausted\",\"message\":\"insufficient quota, please top up\",\"request_id\":\"req_adf0cf48be9141e1\",\"fault\":\"account\",\"retryable\":false,\"next_steps\":[\"The balance can't pay for this call. Nothing was charged. The account has never topped up; tell the user a first top-up opens at https://everyinfra.com/app#redeem?amount=10 (see `topup`).\"],\"topup\":{\"first_topup\":true,\"amount_usd\":10,\"url\":\"https://everyinfra.com/app#redeem?amount=10\",\"message\":\"This account has never topped up. A"
+   },
+   {
+    "source": "producthunt/trending",
+    "reason": "http_402",
+    "detail": "{\"error\":{\"code\":\"quota_exhausted\",\"message\":\"insufficient quota, please top up\",\"request_id\":\"req_aa11b035fb144d3b\",\"fault\":\"account\",\"retryable\":false,\"next_steps\":[\"The balance can't pay for this call. Nothing was charged. The account has never topped up; tell the user a first top-up opens at https://everyinfra.com/app#redeem?amount=10 (see `topup`).\"],\"topup\":{\"first_topup\":true,\"amount_usd\":10,\"url\":\"https://everyinfra.com/app#redeem?amount=10\",\"message\":\"This account has never topped up. A"
+   },
+   {
+    "source": "google_news/search",
+    "reason": "http_402",
+    "detail": "{\"error\":{\"code\":\"quota_exhausted\",\"message\":\"insufficient quota, please top up\",\"request_id\":\"req_53a8669fc146442e\",\"fault\":\"account\",\"retryable\":false,\"next_steps\":[\"The balance can't pay for this call. Nothing was charged. The account has never topped up; tell the user a first top-up opens at https://everyinfra.com/app#redeem?amount=10 (see `topup`).\"],\"topup\":{\"first_topup\":true,\"amount_usd\":10,\"url\":\"https://everyinfra.com/app#redeem?amount=10\",\"message\":\"This account has never topped up. A"
+   }
+  ]
+ },
+ "index_entry": {
+  "date": "2026-12-19",
+  "title": "EveryInfra Trend Digest · Sat, Dec 19",
+  "keywords": [
+   "DiffTape",
+   "Lightweight",
+   "信语 OpenBoard"
+  ],
+  "count": 5
+ }
+}
