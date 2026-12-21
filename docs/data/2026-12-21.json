@@ -1,0 +1,122 @@
+{
+ "version": 1,
+ "date": "2026-12-21",
+ "language": "en",
+ "title": "EveryInfra Trend Digest · Mon, Dec 21",
+ "keywords": [
+  "Mac",
+  "iPhone",
+  "Bulchimbeon"
+ ],
+ "sections": [
+  {
+   "id": "ruanyf_weekly",
+   "label": "周刊项目精选",
+   "icon_url": "",
+   "items": [
+    {
+     "id": "ruanyf_weekly:onehumanbeing/esp32-iphone-agent",
+     "source": "ruanyf_weekly",
+     "title": "ESP32 iPhone Agent",
+     "url": "https://github.com/onehumanbeing/esp32-iphone-agent",
+     "summary": "使用一块约 7 美元的 ESP32-S3 开发板，插入 iPhone 的 USB 接口，让 AI 模型操作手机，实现手机自动化，不需要 Mac、不需要开发者账号、不需要越狱。（@onehumanbe…",
+     "metric_text": "周刊第 415 期",
+     "metrics": [],
+     "why": "",
+     "extra": {
+      "platform": "ruanyf_weekly",
+      "issue": 415
+     }
+    },
+    {
+     "id": "ruanyf_weekly:s3onghyun/bulchimbeon",
+     "source": "ruanyf_weekly",
+     "title": "Bulchimbeon",
+     "url": "https://github.com/s3onghyun/bulchimbeon",
+     "summary": "一个 macOS 开源软件，在 Claude Code、Codex 等 AI 编程代理工作时阻止 Mac 休眠，支持合盖保持唤醒、过热暂停、低电量退出。（@s3onghyun 投稿）",
+     "metric_text": "周刊第 415 期",
+     "metrics": [],
+     "why": "",
+     "extra": {
+      "platform": "ruanyf_weekly",
+      "issue": 415
+     }
+    },
+    {
+     "id": "ruanyf_weekly:rootsunc/cnequity",
+     "source": "ruanyf_weekly",
+     "title": "CNEquity",
+     "url": "https://github.com/rootsunc/cnequity",
+     "summary": "开源、自托管的 A 股数据湖，把行情、财报、资金面、公司事件、宏观和期货期权等55个数据集采集到本地，可以用 Python、SQL、网页控制台和 MCP 进行查询。（@rootSunc 投稿）",
+     "metric_text": "周刊第 415 期",
+     "metrics": [],
+     "why": "",
+     "extra": {
+      "platform": "ruanyf_weekly",
+      "issue": 415
+     }
+    },
+    {
+     "id": "ruanyf_weekly:illegalcreed/type-pal",
+     "source": "ruanyf_weekly",
+     "title": "AI 重新实现《仙剑奇侠传》",
+     "url": "https://github.com/illegalcreed/type-pal",
+     "summary": "网友使用 AI，基于 TypeScript 语言从零重写 1995 年的单机游戏《仙剑奇侠传》，打开浏览器就能玩，主线可以一直打到结局。（@IllegalCreed 投稿）",
+     "metric_text": "周刊第 415 期",
+     "metrics": [],
+     "why": "",
+     "extra": {
+      "platform": "ruanyf_weekly",
+      "issue": 415
+     }
+    },
+    {
+     "id": "ruanyf_weekly:mars-base/rime-input-method-guide",
+     "source": "ruanyf_weekly",
+     "title": "Linux 中文输入法配置",
+     "url": "https://github.com/mars-base/rime-input-method-guide",
+     "summary": "这个仓库详细介绍 Debian 系统启用 fcitx5 + Rime 中文输入法，有每一步的操作指南。（@mars-base 投稿）",
+     "metric_text": "周刊第 415 期",
+     "metrics": [],
+     "why": "",
+     "extra": {
+      "platform": "ruanyf_weekly",
+      "issue": 415
+     }
+    }
+   ]
+  }
+ ],
+ "weekly": null,
+ "usage": {
+  "calls": 3,
+  "charged_usd": 0.0,
+  "failed": [
+   {
+    "source": "github/trending",
+    "reason": "http_402",
+    "detail": "{\"error\":{\"code\":\"quota_exhausted\",\"message\":\"insufficient quota, please top up\",\"request_id\":\"req_2edc9a533d9f4365\",\"fault\":\"account\",\"retryable\":false,\"next_steps\":[\"The balance can't pay for this call. Nothing was charged. The account has never topped up; tell the user a first top-up opens at https://everyinfra.com/app#redeem?amount=10 (see `topup`).\"],\"topup\":{\"first_topup\":true,\"amount_usd\":10,\"url\":\"https://everyinfra.com/app#redeem?amount=10\",\"message\":\"This account has never topped up. A"
+   },
+   {
+    "source": "producthunt/trending",
+    "reason": "http_402",
+    "detail": "{\"error\":{\"code\":\"quota_exhausted\",\"message\":\"insufficient quota, please top up\",\"request_id\":\"req_eed939f96d5d4c97\",\"fault\":\"account\",\"retryable\":false,\"next_steps\":[\"The balance can't pay for this call. Nothing was charged. The account has never topped up; tell the user a first top-up opens at https://everyinfra.com/app#redeem?amount=10 (see `topup`).\"],\"topup\":{\"first_topup\":true,\"amount_usd\":10,\"url\":\"https://everyinfra.com/app#redeem?amount=10\",\"message\":\"This account has never topped up. A"
+   },
+   {
+    "source": "google_news/search",
+    "reason": "http_402",
+    "detail": "{\"error\":{\"code\":\"quota_exhausted\",\"message\":\"insufficient quota, please top up\",\"request_id\":\"req_c9d1f6eae9a2423b\",\"fault\":\"account\",\"retryable\":false,\"next_steps\":[\"The balance can't pay for this call. Nothing was charged. The account has never topped up; tell the user a first top-up opens at https://everyinfra.com/app#redeem?amount=10 (see `topup`).\"],\"topup\":{\"first_topup\":true,\"amount_usd\":10,\"url\":\"https://everyinfra.com/app#redeem?amount=10\",\"message\":\"This account has never topped up. A"
+   }
+  ]
+ },
+ "index_entry": {
+  "date": "2026-12-21",
+  "title": "EveryInfra Trend Digest · Mon, Dec 21",
+  "keywords": [
+   "Mac",
+   "iPhone",
+   "Bulchimbeon"
+  ],
+  "count": 5
+ }
+}

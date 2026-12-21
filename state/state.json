@@ -2,13 +2,13 @@
  "repository": "seemelala/tt-trend-digest",
  "seen": {},
  "snapshots": {
-  "2026-12-13": {},
   "2026-12-14": {},
   "2026-12-16": {},
   "2026-12-17": {},
   "2026-12-18": {},
   "2026-12-19": {},
-  "2026-12-20": {}
+  "2026-12-20": {},
+  "2026-12-21": {}
  },
  "version": 1,
  "weekly_project_history": {
@@ -57,6 +57,7 @@
   "ruanyf_weekly:hyphy-void/parcel": "2026-12-14",
   "ruanyf_weekly:icloudza/caplo": "2026-12-20",
   "ruanyf_weekly:iggredible/learn-vim": "2026-12-16",
+  "ruanyf_weekly:illegalcreed/type-pal": "2026-12-21",
   "ruanyf_weekly:isixe/bg2x": "2026-12-20",
   "ruanyf_weekly:ismoshushi/mocast": "2026-12-12",
   "ruanyf_weekly:ivan666jjj/yuanmingyuan-restoration": "2026-11-28",
@@ -80,6 +81,7 @@
   "ruanyf_weekly:lxyeternal/trace": "2026-11-27",
   "ruanyf_weekly:lyra-language/termina": "2026-12-18",
   "ruanyf_weekly:maillab/cloud-mail": "2026-12-08",
+  "ruanyf_weekly:mars-base/rime-input-method-guide": "2026-12-21",
   "ruanyf_weekly:marvae/douban-cli": "2026-12-16",
   "ruanyf_weekly:matthart1983/netwatch": "2026-12-13",
   "ruanyf_weekly:mengdehong/giligili": "2026-12-18",
@@ -92,6 +94,7 @@
   "ruanyf_weekly:netdata/netdata": "2026-11-25",
   "ruanyf_weekly:netdcy/flowvision": "2026-11-25",
   "ruanyf_weekly:oleafly/oleafly": "2026-12-07",
+  "ruanyf_weekly:onehumanbeing/esp32-iphone-agent": "2026-12-21",
   "ruanyf_weekly:oodzchen/rime-desktop": "2026-12-05",
   "ruanyf_weekly:openboard-chat/openboard": "2026-12-19",
   "ruanyf_weekly:overflowy/make-look-scanned": "2026-12-07",
@@ -101,6 +104,8 @@
   "ruanyf_weekly:ray-lea/argus": "2026-12-05",
   "ruanyf_weekly:richard-zhang1019/crossbow": "2026-12-03",
   "ruanyf_weekly:rokartur/rscode": "2026-12-18",
+  "ruanyf_weekly:rootsunc/cnequity": "2026-12-21",
+  "ruanyf_weekly:s3onghyun/bulchimbeon": "2026-12-21",
   "ruanyf_weekly:sao-coding/locus": "2026-11-28",
   "ruanyf_weekly:saragordic/window-sweaters": "2026-11-29",
   "ruanyf_weekly:shaongitbd/doory": "2026-12-17",
