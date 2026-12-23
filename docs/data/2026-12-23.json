@@ -1,0 +1,122 @@
+{
+ "version": 1,
+ "date": "2026-12-23",
+ "language": "en",
+ "title": "EveryInfra Trend Digest · Wed, Dec 23",
+ "keywords": [
+  "Windows",
+  "macOS",
+  "PecoFence"
+ ],
+ "sections": [
+  {
+   "id": "ruanyf_weekly",
+   "label": "周刊项目精选",
+   "icon_url": "",
+   "items": [
+    {
+     "id": "ruanyf_weekly:dayuanjiang/pecofence",
+     "source": "ruanyf_weekly",
+     "title": "PecoFence",
+     "url": "https://github.com/dayuanjiang/pecofence",
+     "summary": "免费开源的 Windows 11 桌面图标管理工具，整理桌面上的程序快捷方式、文件和文件夹。（@DayuanJiang 投稿）",
+     "metric_text": "周刊第 414 期",
+     "metrics": [],
+     "why": "",
+     "extra": {
+      "platform": "ruanyf_weekly",
+      "issue": 414
+     }
+    },
+    {
+     "id": "ruanyf_weekly:qsnh/skillsgist",
+     "source": "ruanyf_weekly",
+     "title": "skillsgist",
+     "url": "https://github.com/qsnh/skillsgist",
+     "summary": "基于 Cloudflare Worker 的私有 Skill 仓库，下载 Skill 需要口令，使用小团队内部使用。（@Qsnh 投稿）",
+     "metric_text": "周刊第 414 期",
+     "metrics": [],
+     "why": "",
+     "extra": {
+      "platform": "ruanyf_weekly",
+      "issue": 414
+     }
+    },
+    {
+     "id": "ruanyf_weekly:kuddev/pebrel",
+     "source": "ruanyf_weekly",
+     "title": "Pebrel",
+     "url": "https://github.com/kuddev/pebrel",
+     "summary": "一个跨平台的终端，适合 Windows 使用，以前的名字是 Nebula。（@Kuddev 投稿）",
+     "metric_text": "周刊第 414 期",
+     "metrics": [],
+     "why": "",
+     "extra": {
+      "platform": "ruanyf_weekly",
+      "issue": 414
+     }
+    },
+    {
+     "id": "ruanyf_weekly:wallpapermachine/wallpapermachine",
+     "source": "ruanyf_weekly",
+     "title": "WallpaperMachine",
+     "url": "https://github.com/wallpapermachine/wallpapermachine",
+     "summary": "开源的 macOS 动态壁纸应用，在 Mac 上运行 Wallpaper Engine 壁纸。（@fzlzjerry 投稿）",
+     "metric_text": "周刊第 414 期",
+     "metrics": [],
+     "why": "",
+     "extra": {
+      "platform": "ruanyf_weekly",
+      "issue": 414
+     }
+    },
+    {
+     "id": "ruanyf_weekly:gentpan/litezip",
+     "source": "ruanyf_weekly",
+     "title": "LiteZip",
+     "url": "https://github.com/gentpan/litezip",
+     "summary": "免费开源的 macOS 压缩与解压工具，把打包、加密、分卷和查看压缩包内容等操作放进一个窗口。（@gentpan 投稿）",
+     "metric_text": "周刊第 414 期",
+     "metrics": [],
+     "why": "",
+     "extra": {
+      "platform": "ruanyf_weekly",
+      "issue": 414
+     }
+    }
+   ]
+  }
+ ],
+ "weekly": null,
+ "usage": {
+  "calls": 3,
+  "charged_usd": 0.0,
+  "failed": [
+   {
+    "source": "github/trending",
+    "reason": "http_402",
+    "detail": "{\"error\":{\"code\":\"quota_exhausted\",\"message\":\"insufficient quota, please top up\",\"request_id\":\"req_130bb9b376e744d0\",\"fault\":\"account\",\"retryable\":false,\"next_steps\":[\"The balance can't pay for this call. Nothing was charged. The account has never topped up; tell the user a first top-up opens at https://everyinfra.com/app#redeem?amount=10 (see `topup`).\"],\"topup\":{\"first_topup\":true,\"amount_usd\":10,\"url\":\"https://everyinfra.com/app#redeem?amount=10\",\"message\":\"This account has never topped up. A"
+   },
+   {
+    "source": "producthunt/trending",
+    "reason": "http_402",
+    "detail": "{\"error\":{\"code\":\"quota_exhausted\",\"message\":\"insufficient quota, please top up\",\"request_id\":\"req_e2a20fdab2bb42fd\",\"fault\":\"account\",\"retryable\":false,\"next_steps\":[\"The balance can't pay for this call. Nothing was charged. The account has never topped up; tell the user a first top-up opens at https://everyinfra.com/app#redeem?amount=10 (see `topup`).\"],\"topup\":{\"first_topup\":true,\"amount_usd\":10,\"url\":\"https://everyinfra.com/app#redeem?amount=10\",\"message\":\"This account has never topped up. A"
+   },
+   {
+    "source": "google_news/search",
+    "reason": "http_402",
+    "detail": "{\"error\":{\"code\":\"quota_exhausted\",\"message\":\"insufficient quota, please top up\",\"request_id\":\"req_ce7c10180e1b4cca\",\"fault\":\"account\",\"retryable\":false,\"next_steps\":[\"The balance can't pay for this call. Nothing was charged. The account has never topped up; tell the user a first top-up opens at https://everyinfra.com/app#redeem?amount=10 (see `topup`).\"],\"topup\":{\"first_topup\":true,\"amount_usd\":10,\"url\":\"https://everyinfra.com/app#redeem?amount=10\",\"message\":\"This account has never topped up. A"
+   }
+  ]
+ },
+ "index_entry": {
+  "date": "2026-12-23",
+  "title": "EveryInfra Trend Digest · Wed, Dec 23",
+  "keywords": [
+   "Windows",
+   "macOS",
+   "PecoFence"
+  ],
+  "count": 5
+ }
+}
