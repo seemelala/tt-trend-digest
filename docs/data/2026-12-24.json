@@ -1,0 +1,122 @@
+{
+ "version": 1,
+ "date": "2026-12-24",
+ "language": "en",
+ "title": "EveryInfra Trend Digest · Thu, Dec 24",
+ "keywords": [
+  "Cloudflare",
+  "Burrow",
+  "core"
+ ],
+ "sections": [
+  {
+   "id": "ruanyf_weekly",
+   "label": "周刊项目精选",
+   "icon_url": "",
+   "items": [
+    {
+     "id": "ruanyf_weekly:arkgravity/burrow",
+     "source": "ruanyf_weekly",
+     "title": "Burrow",
+     "url": "https://github.com/arkgravity/burrow",
+     "summary": "面向小团队和自托管的轻量 OIDC 单点登录服务，使用密码和验证器登录，通过 OpenID Connect 接入支持该协议的应用。（@logic3579 投稿）",
+     "metric_text": "周刊第 414 期",
+     "metrics": [],
+     "why": "",
+     "extra": {
+      "platform": "ruanyf_weekly",
+      "issue": 414
+     }
+    },
+    {
+     "id": "ruanyf_weekly:corvofeng/atv-core",
+     "source": "ruanyf_weekly",
+     "title": "atv-core",
+     "url": "https://github.com/corvofeng/atv-core",
+     "summary": "让 iPhone 控制中心自带的 Apple TV 遥控器，可以直接操控 Android TV 和 Mac。iPhone 无需安装额外 App，也不需要购买 Apple TV。（@corvofeng…",
+     "metric_text": "周刊第 414 期",
+     "metrics": [],
+     "why": "",
+     "extra": {
+      "platform": "ruanyf_weekly",
+      "issue": 414
+     }
+    },
+    {
+     "id": "ruanyf_weekly:elliothux/open-compute",
+     "source": "ruanyf_weekly",
+     "title": "open-compute",
+     "url": "https://github.com/elliothux/open-compute",
+     "summary": "Cloudflare Workers 的开源兼容平台，让 worker 脚本不用修改就能跑在自己的机器上。（@elliothux 投稿）",
+     "metric_text": "周刊第 414 期",
+     "metrics": [],
+     "why": "",
+     "extra": {
+      "platform": "ruanyf_weekly",
+      "issue": 414
+     }
+    },
+    {
+     "id": "ruanyf_weekly:aixisstudio/snitch",
+     "source": "ruanyf_weekly",
+     "title": "Snitch",
+     "url": "https://github.com/aixisstudio/snitch",
+     "summary": "开源的实时网络流量可视化工具，查看你的电脑建立的每一个连接，什么程序正在与谁通信。（@aixisstudio 投稿）",
+     "metric_text": "周刊第 414 期",
+     "metrics": [],
+     "why": "",
+     "extra": {
+      "platform": "ruanyf_weekly",
+      "issue": 414
+     }
+    },
+    {
+     "id": "ruanyf_weekly:aozorae/edgechat",
+     "source": "ruanyf_weekly",
+     "title": "EdgeChat",
+     "url": "https://github.com/aozorae/edgechat",
+     "summary": "基于 Cloudflare 的开源自部署聊天系统，支持群聊与私信，可以与 Telegram 群组双向同步消息。（@aozorae 投稿）",
+     "metric_text": "周刊第 414 期",
+     "metrics": [],
+     "why": "",
+     "extra": {
+      "platform": "ruanyf_weekly",
+      "issue": 414
+     }
+    }
+   ]
+  }
+ ],
+ "weekly": null,
+ "usage": {
+  "calls": 3,
+  "charged_usd": 0.0,
+  "failed": [
+   {
+    "source": "github/trending",
+    "reason": "http_402",
+    "detail": "{\"error\":{\"code\":\"quota_exhausted\",\"message\":\"insufficient quota, please top up\",\"request_id\":\"req_f0f4c93b89964e63\",\"fault\":\"account\",\"retryable\":false,\"next_steps\":[\"The balance can't pay for this call. Nothing was charged. The account has never topped up; tell the user a first top-up opens at https://everyinfra.com/app#redeem?amount=10 (see `topup`).\"],\"topup\":{\"first_topup\":true,\"amount_usd\":10,\"url\":\"https://everyinfra.com/app#redeem?amount=10\",\"message\":\"This account has never topped up. A"
+   },
+   {
+    "source": "producthunt/trending",
+    "reason": "http_402",
+    "detail": "{\"error\":{\"code\":\"quota_exhausted\",\"message\":\"insufficient quota, please top up\",\"request_id\":\"req_1ded78b25f464744\",\"fault\":\"account\",\"retryable\":false,\"next_steps\":[\"The balance can't pay for this call. Nothing was charged. The account has never topped up; tell the user a first top-up opens at https://everyinfra.com/app#redeem?amount=10 (see `topup`).\"],\"topup\":{\"first_topup\":true,\"amount_usd\":10,\"url\":\"https://everyinfra.com/app#redeem?amount=10\",\"message\":\"This account has never topped up. A"
+   },
+   {
+    "source": "google_news/search",
+    "reason": "http_402",
+    "detail": "{\"error\":{\"code\":\"quota_exhausted\",\"message\":\"insufficient quota, please top up\",\"request_id\":\"req_7fc2b4742f2a495a\",\"fault\":\"account\",\"retryable\":false,\"next_steps\":[\"The balance can't pay for this call. Nothing was charged. The account has never topped up; tell the user a first top-up opens at https://everyinfra.com/app#redeem?amount=10 (see `topup`).\"],\"topup\":{\"first_topup\":true,\"amount_usd\":10,\"url\":\"https://everyinfra.com/app#redeem?amount=10\",\"message\":\"This account has never topped up. A"
+   }
+  ]
+ },
+ "index_entry": {
+  "date": "2026-12-24",
+  "title": "EveryInfra Trend Digest · Thu, Dec 24",
+  "keywords": [
+   "Cloudflare",
+   "Burrow",
+   "core"
+  ],
+  "count": 5
+ }
+}
