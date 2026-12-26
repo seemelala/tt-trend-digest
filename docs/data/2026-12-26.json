@@ -1,0 +1,122 @@
+{
+ "version": 1,
+ "date": "2026-12-26",
+ "language": "en",
+ "title": "EveryInfra Trend Digest · Sat, Dec 26",
+ "keywords": [
+  "Airtrove",
+  "GeoSketch",
+  "svg2lottie"
+ ],
+ "sections": [
+  {
+   "id": "ruanyf_weekly",
+   "label": "周刊项目精选",
+   "icon_url": "",
+   "items": [
+    {
+     "id": "ruanyf_weekly:bonaysoft/airtrove",
+     "source": "ruanyf_weekly",
+     "title": "Airtrove",
+     "url": "https://github.com/bonaysoft/airtrove",
+     "summary": "运行在 Cloudflare Workers 的媒体服务器，支持找片、下载、播放等各种功能，不需要自己架设 NAS。（@saltbo 投稿）",
+     "metric_text": "周刊第 425 期",
+     "metrics": [],
+     "why": "",
+     "extra": {
+      "platform": "ruanyf_weekly",
+      "issue": 425
+     }
+    },
+    {
+     "id": "ruanyf_weekly:allen-lofy/geosketch",
+     "source": "ruanyf_weekly",
+     "title": "GeoSketch",
+     "url": "https://github.com/allen-lofy/geosketch",
+     "summary": "一个开源的桌面软件，用来几何画板，绘制数学曲线。（@Allen-Lofy 投稿）",
+     "metric_text": "周刊第 425 期",
+     "metrics": [],
+     "why": "",
+     "extra": {
+      "platform": "ruanyf_weekly",
+      "issue": 425
+     }
+    },
+    {
+     "id": "ruanyf_weekly:xuehua-s/svg2lottie",
+     "source": "ruanyf_weekly",
+     "title": "svg2lottie",
+     "url": "https://github.com/xuehua-s/svg2lottie",
+     "summary": "基于 Rust + WebAssembly 的网页应用，将 SVG 与 CSS 动画编译为 Lottie JSON 格式。（@XueHua-s 投稿）",
+     "metric_text": "周刊第 425 期",
+     "metrics": [],
+     "why": "",
+     "extra": {
+      "platform": "ruanyf_weekly",
+      "issue": 425
+     }
+    },
+    {
+     "id": "ruanyf_weekly:sao-coding/zerorgb",
+     "source": "ruanyf_weekly",
+     "title": "zerorgb",
+     "url": "https://github.com/sao-coding/zerorgb",
+     "summary": "Windows 开源应用，控制 RGB 灯效、风扇曲线等硬件。（@sao-coding 投稿）",
+     "metric_text": "周刊第 425 期",
+     "metrics": [],
+     "why": "",
+     "extra": {
+      "platform": "ruanyf_weekly",
+      "issue": 425
+     }
+    },
+    {
+     "id": "ruanyf_weekly:olalie/tapmap",
+     "source": "ruanyf_weekly",
+     "title": "TapMap",
+     "url": "https://github.com/olalie/tapmap",
+     "summary": "跨平台的桌面软件，可视化显示当前电脑与什么位置进行网络通信。（@olalie 投稿）",
+     "metric_text": "周刊第 425 期",
+     "metrics": [],
+     "why": "",
+     "extra": {
+      "platform": "ruanyf_weekly",
+      "issue": 425
+     }
+    }
+   ]
+  }
+ ],
+ "weekly": null,
+ "usage": {
+  "calls": 3,
+  "charged_usd": 0.0,
+  "failed": [
+   {
+    "source": "github/trending",
+    "reason": "http_402",
+    "detail": "{\"error\":{\"code\":\"quota_exhausted\",\"message\":\"insufficient quota, please top up\",\"request_id\":\"req_3332f9d8bb404b4a\",\"fault\":\"account\",\"retryable\":false,\"next_steps\":[\"The balance can't pay for this call. Nothing was charged. The account has never topped up; tell the user a first top-up opens at https://everyinfra.com/app#redeem?amount=10 (see `topup`).\"],\"topup\":{\"first_topup\":true,\"amount_usd\":10,\"url\":\"https://everyinfra.com/app#redeem?amount=10\",\"message\":\"This account has never topped up. A"
+   },
+   {
+    "source": "producthunt/trending",
+    "reason": "http_402",
+    "detail": "{\"error\":{\"code\":\"quota_exhausted\",\"message\":\"insufficient quota, please top up\",\"request_id\":\"req_7846cee86ded404b\",\"fault\":\"account\",\"retryable\":false,\"next_steps\":[\"The balance can't pay for this call. Nothing was charged. The account has never topped up; tell the user a first top-up opens at https://everyinfra.com/app#redeem?amount=10 (see `topup`).\"],\"topup\":{\"first_topup\":true,\"amount_usd\":10,\"url\":\"https://everyinfra.com/app#redeem?amount=10\",\"message\":\"This account has never topped up. A"
+   },
+   {
+    "source": "google_news/search",
+    "reason": "http_402",
+    "detail": "{\"error\":{\"code\":\"quota_exhausted\",\"message\":\"insufficient quota, please top up\",\"request_id\":\"req_e5a5e74ca8f246a2\",\"fault\":\"account\",\"retryable\":false,\"next_steps\":[\"The balance can't pay for this call. Nothing was charged. The account has never topped up; tell the user a first top-up opens at https://everyinfra.com/app#redeem?amount=10 (see `topup`).\"],\"topup\":{\"first_topup\":true,\"amount_usd\":10,\"url\":\"https://everyinfra.com/app#redeem?amount=10\",\"message\":\"This account has never topped up. A"
+   }
+  ]
+ },
+ "index_entry": {
+  "date": "2026-12-26",
+  "title": "EveryInfra Trend Digest · Sat, Dec 26",
+  "keywords": [
+   "Airtrove",
+   "GeoSketch",
+   "svg2lottie"
+  ],
+  "count": 5
+ }
+}
